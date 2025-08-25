@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+  background: #FBFBFB;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card */
+.custom-card {
+  background: linear-gradient(135deg, #E8F9FF, #C5BAFF);
+  border-radius: 20px;
+}
+
+/* Title */
+.title {
+  color: #4A4A4A;
+  font-size: 1.8rem;
+}
+
+/* Input */
+.custom-input {
+  border-radius: 12px;
+  border: 2px solid #C4D9FF;
+  padding: 10px;
+}
+
+/* Add Button */
+.btn-custom {
+  background: #C4D9FF;
+  color: #2F2F2F;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background: #C5BAFF;
+}
+
+/* List Items */
+.list-group-item {
+  display: flex;
+  justify-content: flex-start;   
+  border: none;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #E8F9FF;
+  transition: transform 0.2s;
+  gap: 10px;
+  flex-wrap: wrap;   
+}
+.list-group-item div {
+  display: flex;
+  flex-shrink: 0; 
+  flex-wrap: wrap;         
+  gap: 6px;
+  justify-content: flex-end;
+}
+.list-group-item:hover {
+  transform: scale(1.02);
+}
+
+/* Completed Task */
+.list-group-item.completed .task-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Buttons inside list */
+.list-group-item button {
+  border-radius: 8px;
+  flex-shrink: 0;          
+}
+
+.task-text {
+  flex: 1;                  
+  min-width: 150px;        
+  white-space: normal;
+  overflow-wrap: break-word;
+}

@@ -1,9 +1,9 @@
 respository link
 
-https://github.com/Rahimol97/calculator_project
+https://github.com/Rahimol97/ToDo_app
 
 
 deployment link
 
-https://rahimol97.github.io/calculator_project/
+https://rahimol97.github.io/ToDo_app/
 
